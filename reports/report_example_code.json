@@ -1,0 +1,15 @@
+{
+  "file": "example_code.py",
+  "flake8_issues": [],
+  "radon_cc": {
+    "error": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\kundan\\OneDrive\\Desktop\\ai-code-reviewer\\.venv\\Scripts\\radon.exe\\__main__.py\", line 2, in <module>\n    from radon import main\n  File \"<frozen importlib._bootstrap>\", line 1360, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1331, in _find_and_load_unlocked\n  File \"<frozen importlib._bootstrap>\", line 935, in _load_unlocked\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1159, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1218, in get_data\nOSError: [Errno 22] Invalid argument"
+  },
+  "radon_mi": {
+    "error": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\kundan\\OneDrive\\Desktop\\ai-code-reviewer\\.venv\\Scripts\\radon.exe\\__main__.py\", line 2, in <module>\n    from radon import main\n  File \"<frozen importlib._bootstrap>\", line 1360, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1331, in _find_and_load_unlocked\n  File \"<frozen importlib._bootstrap>\", line 935, in _load_unlocked\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1159, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1218, in get_data\nOSError: [Errno 22] Invalid argument"
+  },
+  "formatting": {
+    "success": false,
+    "message": "black not found: [WinError 2] The system cannot find the file specified",
+    "formatted_file": null
+  }
+}
